@@ -1,0 +1,7 @@
+{
+"client_name": "My demo app",
+"client_id": "https://tomarayush11.github.io/demo/demo.json",
+"redirect_uris": [
+"http://localhost:8000/oauth21dcr"
+]
+}
